@@ -1,0 +1,6 @@
+{
+  "name": "Algorithm Convergence Visualizer",
+  "description": "An interactive tool to visualize how different algorithms like Gradient Descent and Newton-Raphson converge to solutions over time with dynamic graphs and step-by-step animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
